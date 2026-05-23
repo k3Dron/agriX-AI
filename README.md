@@ -1,5 +1,12 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Project Credit
+
+Built and designed by **Kedron Lucas**.
+
+- Email / handle: `kedronlucas`
+- Portfolio: [https://kedronlucas.vercel.app](https://kedronlucas.vercel.app)
+
 ## Getting Started
 
 First, run the development server:

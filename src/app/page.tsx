@@ -386,9 +386,17 @@ export default function LandingPage() {
             <Leaf className="h-4 w-4 text-primary-500" />
             <span className="text-sm font-semibold gradient-text">agriX AI</span>
           </div>
-          <p className="text-xs text-surface-200/30">
-            Built with Next.js 15 · Multi-Agent Architecture · Cloud-Native · IoT Ready
-          </p>
+          <div className="space-y-2 text-right">
+            <p className="text-xs text-surface-200/50">
+              Built and designed by <strong>Kedron Lucas</strong> · Email / handle: <code>kedronlucas</code>
+            </p>
+            <p className="text-xs text-surface-200/50">
+              Portfolio: <a href="https://kedronlucas.vercel.app" className="text-primary-400 hover:text-primary-300">kedronlucas.vercel.app</a>
+            </p>
+            <p className="text-xs text-surface-200/30">
+              Built with Next.js 15 · Multi-Agent Architecture · Cloud-Native · IoT Ready
+            </p>
+          </div>
         </div>
       </footer>
     </div>

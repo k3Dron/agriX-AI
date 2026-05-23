@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   title: "agriX AI — Intelligent Crop Assistant",
   description:
     "AI-powered crop disease detection, predictive analytics, IoT sensor integration, and community alerts for smart, preventive agriculture.",
+  author: "Kedron Lucas",
+  creator: "kedronlucas",
   keywords: ["agriculture", "AI", "crop disease", "IoT", "smart farming"],
 };
 
